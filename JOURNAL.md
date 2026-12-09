@@ -1,4 +1,4 @@
----
+<img width="1917" height="1006" alt="Screenshot 2026-12-02 114053" src="https://github.com/user-attachments/assets/28dd1ca8-6792-4c8e-8d24-4dc123799655" />---
 title: "Clean O Bot"
 author: "Klinsman Tiong"
 description: "A vacuum cleaner robot that can track it's movement to make sure every space is covered and not to go back to places already covered"
@@ -133,11 +133,17 @@ added 2 motors and l298n motor controller
 [Series-BFB.pdf](https://github.com/user-attachments/files/36071892/Series-BFB.pdf)
 this is the dimension of blower
 
+<img width="1238" height="862" alt="Screenshot 2026-11-30 113549" src="https://github.com/user-attachments/assets/bca41106-e985-4f9d-b97b-ff3d6702d4fd" />
+<img width="1917" height="1016" alt="Screenshot 2026-12-02 111924" src="https://github.com/user-attachments/assets/e5fbb7c2-d4d9-40e0-8de3-87a5369c74ef" />
+
+
 **Total time spent:2 hour**
 
 # December 2nd: Finishing the blower motor
 
 Finally finished the blower motor had to fix the mounting hole on the right not being linked to the blower motor and was glitching out like it keeps moving and had to find out how to do it through claude and googles gemini to fix it by reversing the direction of mounting hole's boss extrude then readjusting its position cause turns out its actually like moving away from the blower motor then made the battery which was easy no problems occurred there.
+
+<img width="1917" height="1006" alt="Screenshot 2026-12-02 114053" src="https://github.com/user-attachments/assets/22d0651d-538f-44bc-bf75-758ee885bcab" />
 
 <img width="1917" height="1011" alt="image" src="https://github.com/user-attachments/assets/bc0315e0-4f00-472d-b34b-c8cf0a10f9bc" />
 <img width="1917" height="1010" alt="image" src="https://github.com/user-attachments/assets/8ed8fd8f-eed9-4275-82b7-609a4192eba4" />
