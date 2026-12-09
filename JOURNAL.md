@@ -127,4 +127,4 @@ Then did some more coding like my bump switch and researched a little on how to 
 
 # November 30th: Designing the blower motor and added some parts
 
-Still learning how do cad a lot of controls im not used to it yet so took me some time to make the blower motor i mean should have taken less time but i am not very good at this so it took more time editing and fixing it. i took the parts from [![Grabcad](https://grabcad.com/)]
+Still learning how do cad a lot of controls im not used to it yet so took me some time to make the blower motor i mean should have taken less time but i am not very good at this so it took more time editing and fixing it. i took the parts from [Grabcad](https://grabcad.com/)
