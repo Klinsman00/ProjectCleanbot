@@ -124,3 +124,7 @@ Then did some more coding like my bump switch and researched a little on how to 
 <img width="1166" height="657" alt="image" src="https://github.com/user-attachments/assets/77817188-a5b6-48fb-abb3-37f1d26cefaa" />
 
 **Total time spent:3 hour**
+
+# November 30th: Designing the blower motor and added some parts
+
+Still learning how do cad a lot of controls im not used to it yet so took me some time to make the blower motor i mean should have taken less time but i am not very good at this so it took more time editing and fixing it. i took the parts from [![Grabcad](https://grabcad.com/)]
