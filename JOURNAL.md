@@ -130,11 +130,17 @@ Then did some more coding like my bump switch and researched a little on how to 
 Still learning how do cad a lot of controls im not used to it yet so took me some time to make the blower motor i mean should have taken less time but i am not very good at this so it took more time editing and fixing it. i took the parts from [Grabcad](https://grabcad.com/)
 
 added 2 motors and l298n motor controller 
+[Series-BFB.pdf](https://github.com/user-attachments/files/36071892/Series-BFB.pdf)
+this is the dimension of blower
 
 **Total time spent:2 hour**
 
 # December 2nd: Finishing the blower motor
 
 Finally finished the blower motor had to fix the mounting hole on the right not being linked to the blower motor and was glitching out like it keeps moving and had to find out how to do it through claude and googles gemini to fix it by reversing the direction of mounting hole's boss extrude then readjusting its position cause turns out its actually like moving away from the blower motor then made the battery which was easy no problems occurred there.
+
+<img width="1917" height="1011" alt="image" src="https://github.com/user-attachments/assets/bc0315e0-4f00-472d-b34b-c8cf0a10f9bc" />
+<img width="1917" height="1010" alt="image" src="https://github.com/user-attachments/assets/8ed8fd8f-eed9-4275-82b7-609a4192eba4" />
+
 
 **Total time spent:1 hour 30min**
